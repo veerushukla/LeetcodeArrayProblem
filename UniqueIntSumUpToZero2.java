@@ -1,6 +1,5 @@
-package com.Leetcode;
+package com.LeetcodeArrayProblem;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 
 public class UniqueIntSumUpToZero2 {

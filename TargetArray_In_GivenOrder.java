@@ -1,7 +1,6 @@
-package com.Leetcode;
+package com.LeetcodeArrayProblem;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 
 public class TargetArray_In_GivenOrder {
     static void main(String[] args) {

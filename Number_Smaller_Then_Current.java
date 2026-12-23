@@ -1,4 +1,4 @@
-package com.Leetcode;
+package com.LeetcodeArrayProblem;
 
 import java.util.Arrays;
 

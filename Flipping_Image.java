@@ -1,4 +1,4 @@
-package com.Leetcode;
+package com.LeetcodeArrayProblem;
 
 public class Flipping_Image {
     static void main(String[] args) {

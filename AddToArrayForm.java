@@ -1,8 +1,6 @@
-package com.Leetcode;
-import java.awt.*;
+package com.LeetcodeArrayProblem;
 import java.util.*;
 import java.util.List;
-import java.util.Collection;
 
 public class AddToArrayForm {
     static void main(String[] args) {

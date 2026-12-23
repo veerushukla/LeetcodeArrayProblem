@@ -1,6 +1,4 @@
-package com.Leetcode;
-
-import java.util.Arrays;
+package com.LeetcodeArrayProblem;
 
 public class Richest_Customer_Wealth {
     static void main(String[] args) {

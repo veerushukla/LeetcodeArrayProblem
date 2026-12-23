@@ -1,6 +1,4 @@
-package com.Leetcode;
-
-import java.util.ArrayList;
+package com.LeetcodeArrayProblem;
 
 public class TransposeOfMatrix {
 

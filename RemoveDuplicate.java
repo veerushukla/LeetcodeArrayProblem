@@ -1,6 +1,4 @@
-package com.Leetcode;
-
-import java.util.Arrays;
+package com.LeetcodeArrayProblem;
 
 public class RemoveDuplicate {
     static void main(String[] args) {
